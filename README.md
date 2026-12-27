@@ -14,4 +14,4 @@ Projects by Rudr Dave, BBA (Artificial Intelligence), Amity University, Noida.
 
 Every market figure and brand observation comes from public sources listed on each project page. No campaign was run for the planning projects. Notebook pages are executed outputs of the Python code.
 
-The site files live in `site/`, added by the deploy workflow. This repository is published with GitHub Pages.
+Site source: `site/` (HTML, CSS and notebook files). The site is published with GitHub Pages through the workflow in `.github/workflows/deploy.yml`.
